@@ -1,4 +1,4 @@
-### [Concept Proposal](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal)<br><br>
+### [Concept Proposal](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal)<br>
 
 **[1. Introduction](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#1-introduction)**<br><br>
 **[2. Domain/Problem Space](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#2-domainproblem-space)**<br>
