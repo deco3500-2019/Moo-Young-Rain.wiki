@@ -38,43 +38,27 @@ Compared to existing social interaction applications specially designed for olde
 
 ## 3.3 Design Considerations on Social & Mobile
 
-Collaboration: There is a different level of participation in the community. For people who have a motivated attitude towards the community, they will get a definite sense of belonging and effectively engagement (Wellman, Haase, Witte, & Hampton, 2001). We want to provide an experience that neighbourhood could give supportive and facilitating collaboration in the community. For those inarticulate older people, they will not feel helpless due to their personality in hybrid communication space.
+**Collaboration**: There is a different level of participation in the community. For people who have a motivated attitude towards the community, they will get a definite sense of belonging and effectively engagement (Wellman, Haase, Witte, & Hampton, 2001). We want to provide an experience that neighbourhood could give supportive and facilitating collaboration in the community. For those inarticulate older people, they will not feel helpless due to their personality in hybrid communication space.
 
-Awareness: People pay less attention to physical surroundings when they are online (Anderson & Tracey, 2001). The concept is designed to eliminate the line between online and offline so that users can benefit from the shared spacing through feedbacks and activities. Functions similar to user testimonials of involving into particular communities could be applied in the platform.
+**Awareness**: People pay less attention to physical surroundings when they are online (Anderson & Tracey, 2001). The concept is designed to eliminate the line between online and offline so that users can benefit from the shared spacing through feedbacks and activities. Functions similar to user testimonials of involving into particular communities could be applied in the platform.
 
-Context: Apart from close relationships with family members, broader social context such as neighbourhood or community are considered as an essential perspective of the social network. Neighbourhood characters such as walkable areas, traffic, and recreational facilities will influence social networks (Holt-Lunstad, 2018). In our designed platform, the scope of users that can interact with each other is within a certain distance of community for physical collaboration, such as in the same suburb or housing estate. While for virtual interactions, such as people with the same interests, facing the same illness and with similar backgrounds, they are not restricted to the same physical location. It is more like an online space for senior users to establish social relationships.
+**Context**: Apart from close relationships with family members, broader social context such as neighbourhood or community are considered as an essential perspective of the social network. Neighbourhood characters such as walkable areas, traffic, and recreational facilities will influence social networks (Holt-Lunstad, 2018). In our designed platform, the scope of users that can interact with each other is within a certain distance of community for physical collaboration, such as in the same suburb or housing estate. While for virtual interactions, such as people with the same interests, facing the same illness and with similar backgrounds, they are not restricted to the same physical location. It is more like an online space for senior users to establish social relationships.
 
-Privacy: Concerns exist for real personal data to be used in the platform. Research on social media has found that older adults have difficulty in understanding privacy settings. They have not realized their completed open public profiles online (Brandtzaeg, Luders, & Skjetne, 2010). It could be the location, contact information, demographic information for residents. In our design, users have privacy control to set availability for others to access their profile. If the profile is invisible to others, there will be only shown tags of a person with some preset characteristics. For close social networks among users, they can set specific availability for each item in profile to build trust with the people around them. 
+**Privacy**: Concerns exist for real personal data to be used in the platform. Research on social media has found that older adults have difficulty in understanding privacy settings. They have not realized their completed open public profiles online (Brandtzaeg, Luders, & Skjetne, 2010). It could be the location, contact information, demographic information for residents. In our design, users have privacy control to set availability for others to access their profile. If the profile is invisible to others, there will be only shown tags of a person with some preset characteristics. For close social networks among users, they can set specific availability for each item in profile to build trust with the people around them. 
 
-Social: Users are represented in the platform using real name to identify themselves. The platform is assumed as a trustworthy place to communicate. The advantage is to prevent the elderly from being promoted by spam messages or commercial advertisements that may occur loss in money or safety. Besides, evidence has shown that people who have more social connection live longer (Holt-Lunstad, Smith, & Layton, 2010). Such kind of positive social relationships can be formed by eliminating the barriers to participation and shortening the gap of face-to-face communication. 
+**Social**: Users are represented in the platform using real name to identify themselves. The platform is assumed as a trustworthy place to communicate. The advantage is to prevent the elderly from being promoted by spam messages or commercial advertisements that may occur loss in money or safety. Besides, evidence has shown that people who have more social connection live longer (Holt-Lunstad, Smith, & Layton, 2010). Such kind of positive social relationships can be formed by eliminating the barriers to participation and shortening the gap of face-to-face communication. 
 
 However, situations may appear that some elderly are reluctant to ask for help or communicate with others when ageing. Intangible resources like emotional support and tangible material aid are found to be less able to form through online interactions (Wellman et al., 2001). This platform is designed to provide an available channel for them to communicate with the outside world from home. 
 
-Persuasive Computing: Apart from functionality, interface design should be simple, easy to understand and without complicated interactions for senior users. Due to the general presbyopia among the elderly, the form of intervention is based more on vocal and visual components which enhance ease of use. In order to provide a higher acceptance and usability for the elderly, approaches like interview and probes will be needed to investigate their daily behaviour further to discover their potential habits and needs. We want to provide adaptive solutions that keep the existing social patterns and enhance the usability for the elderly and the disabled to compensate age-related declines (Coelho & Duarte, 2016).
+**Persuasive Computing**: Apart from functionality, interface design should be simple, easy to understand and without complicated interactions for senior users. Due to the general presbyopia among the elderly, the form of intervention is based more on vocal and visual components which enhance ease of use. In order to provide a higher acceptance and usability for the elderly, approaches like interview and probes will be needed to investigate their daily behaviour further to discover their potential habits and needs. We want to provide adaptive solutions that keep the existing social patterns and enhance the usability for the elderly and the disabled to compensate age-related declines (Coelho & Duarte, 2016).
 
 # 4. Plan of work
 
 Before doing research and designing a system, it is essential to create a reasonable timeline and mark the task content and the time required because it can forcefully urge us to complete the task within the limited time. Besides, splitting the tasks that need to be completed can help us to have an overall understanding of the whole project schedule and content in advance, avoiding deviations from the topic. Therefore, based on the deadline of each task, combined with the project progress that our project needs to carry out, all possible research and creation activities are sorted by time.
 
-Due date    Phase    Description
-01/09/2019    Idea generation    Project concept
-06/09/2019    Domain research    Analyze existing systems
-08/09/2019    User research    •    Questionnaire
-•    Interview
-12/09/2019    Establish requirement    •    Persona
-•    Scenario
-•    Storyboard
-•    UX goals
-14/09/2019    Design    Design the product
-14/09/2019    Prototype    Paper prototype
-19/09/2019    Evaluation    •    Think Aloud
-•    TAM
-29/09/2019    Reestablish requirement    Update requirement
-05/10/2019    Iteration    Digital prototype
-10/10/2019    Evaluation    •    Think Aloud
-•    Heuristic Evaluation
-16/10/2019    Reestablish requirement    Update requirement
-21/10/2019    Final Prototype    High-fidelity prototype
+![Timeline of Plan](https://i.imgur.com/0jYhA6G.png)
+
+<p align="center">Table 1 - Plan of Work</p>
 
 ## 4.1 Initial requirements and design
 
@@ -103,35 +87,37 @@ Our team is named Moo-Young-Rain, with five members major in interaction design.
 
 The team leader is responsible for full coordination and organization, including meeting arrangement, notes upload and project schedule and project supervision, tasks allocation, team connection, etc. The designer is the person who has a good command of Adobe creative suite applications, so she is sure to be in charge of the design and multimedia works in the whole project, for instance: mock-up, sketch, prototype, HiFi interaction design, video shooting and editing. For the coordinator and assistant, due to their personality of patience, carefulness and concentration, they mainly focus on assistance and coordination work, such as recording, material preparing, photos and documents sorting, team and tutor connection etc.
 
-Tianrui Zhang (Rhea) is our team leader who is responsible for making schedule, arrangement, task distribution, supervision and follow-up. She can do a better job in a relaxing and pleasant environment and generally working in the afternoon. She can also shift pressure to the driving force and commit to high-quality performance before the deadline.
-Strength: Have the keen ability to organize with high responsibility; good at making decisions; excellent in distributing tasks, duties and works based on every member’s personality; collect and summarize everyone's recommendations and suggestions to clarify the team's goals and direction.
-Weakness: Not excellent in English speaking and writing.
-Aspiration: Create products that can help people improve their lives and make them more accessible.
-Object: Put forward more and better ideas in the design process; guide four team members to improve their ideas, conduct more research to find user needs and achieve a new goal step by step; help them understand our point and accomplish every task.
+**Tianrui Zhang (Rhea)** is our team leader who is responsible for making schedule, arrangement, task distribution, supervision and follow-up. She can do a better job in a relaxing and pleasant environment and generally working in the afternoon. She can also shift pressure to the driving force and commit to high-quality performance before the deadline.
+
+_Strength_: Have the keen ability to organize with high responsibility; good at making decisions; excellent in distributing tasks, duties and works based on every member’s personality; collect and summarize everyone's recommendations and suggestions to clarify the team's goals and direction.
+
+_Weakness_: Not excellent in English speaking and writing.
+_Aspiration_: Create products that can help people improve their lives and make them more accessible.
+_Object_: Put forward more and better ideas in the design process; guide four team members to improve their ideas, conduct more research to find user needs and achieve a new goal step by step; help them understand our point and accomplish every task.
  
-Jianing Jin (Sophia) is our communicator, who is in charge of communicating with lecturers, tutors and other team members as well as assist others work. She can also get excellent performance in the afternoon in pleasant surroundings.
-Strength: Friendly and willing to help others; have own opinion on some topic; good at communicating and express own views; love exploration and innovation. 
-Weakness:  Poor time management.
-Aspiration: Generate creative ideas through team brainstorming, enhance social communication and improve technical skills. 
-Object: Use the previous knowledge to provide professional advice in the team project. Design a reasonable project implementation plan to save time and help the team do the graphic design work. Use social ability to help the team connection with others. 
+**Jianing Jin (Sophia)** is our communicator, who is in charge of communicating with lecturers, tutors and other team members as well as assist others work. She can also get excellent performance in the afternoon in pleasant surroundings.
+_Strength_: Friendly and willing to help others; have own opinion on some topic; good at communicating and express own views; love exploration and innovation. 
+_Weakness_:  Poor time management.
+_Aspiration_: Generate creative ideas through team brainstorming, enhance social communication and improve technical skills. 
+_Object_: Use the previous knowledge to provide professional advice in the team project. Design a reasonable project implementation plan to save time and help the team do the graphic design work. Use social ability to help the team connection with others. 
  
-Liqian You (YoYo) is our designer, responsible for designing the graphic work and providing technical support. Her best performance is to work follow the schedule and tasks plan. Her favourite time of day is during the early morning before 10 am. At that time, she can achieve the best results and have a clear idea. 
-Strength: Optimistic, work hard with high efficiency; commit an achievement for lasting value; willing to help others; good at writing and drawing and interested in exploring new things.
-Weakness:  Idealism, sensibility, poor logical thinking, not good at maths and science.
-Aspiration: Learn logical thinking and critical thinking, develop back-end, meet new friends and improve social communication. 
-Object: In the team project, she plays the role of design and sketching, technology support; help do team research and collect data.
+**Liqian You (YoYo)** is our designer, responsible for designing the graphic work and providing technical support. Her best performance is to work follow the schedule and tasks plan. Her favourite time of day is during the early morning before 10 am. At that time, she can achieve the best results and have a clear idea. 
+_Strength_: Optimistic, work hard with high efficiency; commit an achievement for lasting value; willing to help others; good at writing and drawing and interested in exploring new things.
+_Weakness_:  Idealism, sensibility, poor logical thinking, not good at maths and science.
+_Aspiration_: Learn logical thinking and critical thinking, develop back-end, meet new friends and improve social communication. 
+_Object_: In the team project, she plays the role of design and sketching, technology support; help do team research and collect data.
  
-Jiexiang Xu (Iris) is our coordinator. She is responsible for recording the meeting, sorting and arranging documents. She likes to work in a quiet environment and her favourite time of day is 9 pm to 3 am. During this period, she would be more creative and efficient than working in the early morning before the deadline.
-Strength: Good at cooperation and teamwork and be able to summarize and organize different perspectives to help resolve conflicts; pay attention to details in order to avoid creating an unreasonable design and be responsible for her works.
-Weakness: Lack of innovation and hard to create new ideas.
-Aspiration: Strengthen individual innovation and creation skills and help team design reasonable and attractive products.
-Object: Deeply understand user needs by using several research methods, distinctive design products to help users solve problems, and play multiple roles in the team to get achievements. 
+**Jiexiang Xu (Iris)** is our coordinator. She is responsible for recording the meeting, sorting and arranging documents. She likes to work in a quiet environment and her favourite time of day is 9 pm to 3 am. During this period, she would be more creative and efficient than working in the early morning before the deadline.
+_Strength_: Good at cooperation and teamwork and be able to summarize and organize different perspectives to help resolve conflicts; pay attention to details in order to avoid creating an unreasonable design and be responsible for her works.
+_Weakness_: Lack of innovation and hard to create new ideas.
+_Aspiration_: Strengthen individual innovation and creation skills and help team design reasonable and attractive products.
+_Object_: Deeply understand user needs by using several research methods, distinctive design products to help users solve problems, and play multiple roles in the team to get achievements. 
  
-Peiwen Li (Elva) is our coordinator, who is mainly responsible for technical support on GitHub and monitoring overall progress. She prefers a quiet place to work in the afternoon. She can be involved in working when she was not disturbed by any social media and finish tasks on time.
-Strength: Sincere and warm-hearted, willing to help others; full of curiosity, willing to walk out of the comfort zone and try different things; good at listening to different ideas, observing insights and discovering new things
-Weakness: Perfectionism, pay too much attention to details, limited depth of thinking about unfamiliar areas
-Aspiration: Practice the process of design products, improve the professional design and developing skills and propose reasonable and practical solutions based on user needs
-Object: Conduct project research, deepen study user’s requirements, provide technical and design support in the team project
+**Peiwen Li (Elva)** is our coordinator, who is mainly responsible for technical support on GitHub and monitoring overall progress. She prefers a quiet place to work in the afternoon. She can be involved in working when she is not disturbed by any social media and finish tasks on time.
+_Strength_: Sincere and warm-hearted, willing to help others; full of curiosity, willing to walk out of the comfort zone and try different things; good at listening to different ideas, observing insights and discovering new things.
+_Weakness_: Perfectionism, pay too much attention to details, limited depth of thinking about unfamiliar areas.
+_Aspiration_: Practice the process of design products, improve the professional design and developing skills and propose reasonable and practical solutions based on user needs.
+_Object_: Conduct project research, deepen study user’s requirements, provide technical and design support in the team project.
 
 # 6. SCORE Analysis
 
@@ -140,6 +126,7 @@ Object: Conduct project research, deepen study user’s requirements, provide te
 ### 6.1.1 Strengths within the team 
 
 Firstly, team members are familiar with each other and share the same native language, which will make communication between the team members smoother and more accessible and will not cause ambiguity due to language barriers. At the same time, because of mutual understanding, everyone has a general understanding of each other's strengths and weaknesses, the wasted time of unreasonable task assignment due to the unfamiliar with team members will be significantly avoided.
+
 Secondly, the group is made up of five interaction design students. Everyone has the experience of teamwork and has participated in an entire project. So, we have a more comprehensive understanding of the design process, which will make our group plan more reasonable and more targeted. Although the team members share the same major, we have different knowledge reserves due to different course selection and experience. Some of the team members have a better understanding of HCI theory, which helps collect and analyze relevant data in the future, and better understanding user needs in order to achieve the user-centred design. Some members are familiar with graphic design, and these people are proficient in graphic design software such as PS, AI, this can provide constructive advice for future interface design and prototype design.  Some people have experience in website development and have an understanding of the front-end and back-end technology, which can be used to estimate the feasibility of the project. We can learn new knowledge through group work, and we can consider our project from different professional perspectives, making our idea more comprehensive, more specific and more innovative.
 
 Thirdly, every group member takes the group project very seriously, and we are happy to express our own opinions within the group. The leader of the team has strong organizational leadership, and the team members can always understand what they should do. We have made a detailed plan for our project, and each team member is very responsible and will complete the task assigned by the team leader on time. All team members follow the content on the team contract, whether, through social platforms or face-to-face group discussions, the team members can get in touch when necessary. In group activities, everyone respects each other's ideas. If there are differences of opinion, group members will stand in a rational and fair perspective in order to draw a reasonable conclusion.
@@ -153,6 +140,7 @@ Moreover, we have narrowed down the target user group to elderly and disabled pe
 ## 6.2 Challenges
 
 ### 6.2.1 Challenges within the team 
+
 Due to the difference of enrolled courses and the busy schedule for full-time students, it is difficult to set up a meeting time for everyone to participate. In this case, the absentee will not know the content of the meeting and the current project process, which may cause deviations in the understanding of the project and will also waste some time for other team members to explain the summary of the meeting briefly.
 As remote work becomes more and more common due to its convenience, we will choose to establish a group on the social app for timely communication. The challenges brought by remote communication will affect the flexible operation of the team. For example, excessive communication can lead to information overload, and some information points will be missed for those who are not online. Alternatively, some concepts that are not clearly expressed in the text can cause misunderstandings.
 
@@ -168,6 +156,7 @@ There are opportunities and risks for a product. Firstly, although the number of
 ## 6.4 Responses 
 
 As for the possible responses from others, they might feel this project is beneficial because its aiming at using technology to address a social issue that elderly and disabled people living alone lack social interaction with people around them. The social interaction can be achieved by neighbours posting their plan to go to a particular place, and those people who need help can build a connection with these people by expressing their own need. In consideration of their shyness to ask others for help, the appearance of this system can provide good-hearted neighbours with a platform to make offers of help before the need arises. Also, those elderly and disabled people living alone are provided with a connection with neighbours. Instead of taking the initiative to ask others to help those who need help, those people will understand this helping behaviour as an enthusiastic consulate to help you while doing their own business and this will not burden those people. It can let the relationship between the neighbourhoods go further. In terms of the target audience, people might feel the target audience of the product is clear and focused.
+
 On the flip side, some people will criticize the idea of this project is contrary to our original intention to better integrate the elderly and disabled people living alone into society through technology. For this platform will help them to achieve a comfortable life, the target users will lack the motivation, and even more reluctant to go out for social connection and will be out of touch with society.
 
 # References
