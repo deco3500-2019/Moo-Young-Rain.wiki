@@ -92,31 +92,49 @@ The team leader is responsible for full coordination and organization, including
 _Strength_: Have the keen ability to organize with high responsibility; good at making decisions; excellent in distributing tasks, duties and works based on every member’s personality; collect and summarize everyone's recommendations and suggestions to clarify the team's goals and direction.
 
 _Weakness_: Not excellent in English speaking and writing.
+
 _Aspiration_: Create products that can help people improve their lives and make them more accessible.
+
 _Object_: Put forward more and better ideas in the design process; guide four team members to improve their ideas, conduct more research to find user needs and achieve a new goal step by step; help them understand our point and accomplish every task.
  
 **Jianing Jin (Sophia)** is our communicator, who is in charge of communicating with lecturers, tutors and other team members as well as assist others work. She can also get excellent performance in the afternoon in pleasant surroundings.
+
 _Strength_: Friendly and willing to help others; have own opinion on some topic; good at communicating and express own views; love exploration and innovation. 
+
 _Weakness_:  Poor time management.
+
 _Aspiration_: Generate creative ideas through team brainstorming, enhance social communication and improve technical skills. 
+
 _Object_: Use the previous knowledge to provide professional advice in the team project. Design a reasonable project implementation plan to save time and help the team do the graphic design work. Use social ability to help the team connection with others. 
  
 **Liqian You (YoYo)** is our designer, responsible for designing the graphic work and providing technical support. Her best performance is to work follow the schedule and tasks plan. Her favourite time of day is during the early morning before 10 am. At that time, she can achieve the best results and have a clear idea. 
+
 _Strength_: Optimistic, work hard with high efficiency; commit an achievement for lasting value; willing to help others; good at writing and drawing and interested in exploring new things.
+
 _Weakness_:  Idealism, sensibility, poor logical thinking, not good at maths and science.
+
 _Aspiration_: Learn logical thinking and critical thinking, develop back-end, meet new friends and improve social communication. 
+
 _Object_: In the team project, she plays the role of design and sketching, technology support; help do team research and collect data.
  
 **Jiexiang Xu (Iris)** is our coordinator. She is responsible for recording the meeting, sorting and arranging documents. She likes to work in a quiet environment and her favourite time of day is 9 pm to 3 am. During this period, she would be more creative and efficient than working in the early morning before the deadline.
+
 _Strength_: Good at cooperation and teamwork and be able to summarize and organize different perspectives to help resolve conflicts; pay attention to details in order to avoid creating an unreasonable design and be responsible for her works.
+
 _Weakness_: Lack of innovation and hard to create new ideas.
+
 _Aspiration_: Strengthen individual innovation and creation skills and help team design reasonable and attractive products.
+
 _Object_: Deeply understand user needs by using several research methods, distinctive design products to help users solve problems, and play multiple roles in the team to get achievements. 
  
 **Peiwen Li (Elva)** is our coordinator, who is mainly responsible for technical support on GitHub and monitoring overall progress. She prefers a quiet place to work in the afternoon. She can be involved in working when she is not disturbed by any social media and finish tasks on time.
+
 _Strength_: Sincere and warm-hearted, willing to help others; full of curiosity, willing to walk out of the comfort zone and try different things; good at listening to different ideas, observing insights and discovering new things.
+
 _Weakness_: Perfectionism, pay too much attention to details, limited depth of thinking about unfamiliar areas.
+
 _Aspiration_: Practice the process of design products, improve the professional design and developing skills and propose reasonable and practical solutions based on user needs.
+
 _Object_: Conduct project research, deepen study user’s requirements, provide technical and design support in the team project.
 
 # 6. SCORE Analysis
