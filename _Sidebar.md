@@ -18,6 +18,6 @@
 [6.1 Strengths](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#61-strengths)<br>
 [6.2 Challenges](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#62-challenges)<br>
 [6.3 Options](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#63-options)<br>
-[6.4 Responses](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#64-responses)<br><br>
+[6.4 Responses](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#64-responses)<br>
 
 **[References](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal#references)**<br>
