@@ -3,7 +3,7 @@ Welcome to the Moo-Young-Rain wiki!
 In this wiki are the following files:
 
 * [Concept Proposal](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal)
-* [Design Process Overivew](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Design-Process-Overivew)
+* [Design Process Overview](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Design-Process-Overview)
 
 ## [Research and data conclusion](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issue-512321933)
 1. Literature review
