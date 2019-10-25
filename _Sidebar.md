@@ -24,7 +24,7 @@
 
 
 
-### [Project Proposal](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Concept-Proposal)
+### [Design Process Overview](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Design-Process-Overview)
 
 * [Research and data conclusion](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issue-512321933)
 <br>Stand up (week 9) - [Interview](https://github.com/deco3500-2019/Moo-Young-Rain/issues/1#issue-504954320) & [Workshop](https://github.com/deco3500-2019/Moo-Young-Rain/issues/2#issue-504962487)
