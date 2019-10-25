@@ -58,33 +58,33 @@ In the future, for some simple needs, such as visual effects, detailed rating, s
 # Work distribution
 
 ## Jianing Jin
-Design the low-fidelity prototype
-Work on the medium fidelity prototype with Adobe XD
-Conduct user testing session
-Conduct evaluation of the medium-fidelity prototype
+* Design the low-fidelity prototype
+* Work on the medium fidelity prototype with Adobe XD
+* Conduct user testing session
+* Conduct evaluation of the medium-fidelity prototype
 
 ## Jiexiang Xu
-Design the layout of the overall project
-Assist with the high-fidelity prototype
-Conduct user testing session
-Conduct evaluation of the high-fidelity prototype
+* Design the layout of the overall project
+* Assist with the high-fidelity prototype
+* Conduct user testing session
+* Conduct evaluation of the high-fidelity prototype
 
 ## Liqian You
-Create high-fidelity prototype using html/CSS
-Conduct user testing session
-Give presentation on the standups
-Record notes from the group meeting and workshop session
+* Create high-fidelity prototype using html/CSS
+* Conduct user testing session
+* Give presentation on the standups
+* Record notes from the group meeting and workshop session
 
 ## Peiwen Li
-Video editing for the showcase
-Create the poster for the tradeshow
-Organize file formats and upload GitHub
-Assist with the high-fidelity prototype
+* Video editing for the showcase
+* Create the poster for the tradeshow
+* Organize file formats and upload GitHub
+* Assist with the high-fidelity prototype
 
 ## Tianrui Zhang
-Insert JavaScript in the high-fidelity prototype
-Assist with the medium-fidelity prototype
-Organize group activities and assign tasks
-Planned the user testing session
+* Insert JavaScript in the high-fidelity prototype
+* Assist with the medium-fidelity prototype
+* Organize group activities and assign tasks
+* Planned the user testing session
 
 
