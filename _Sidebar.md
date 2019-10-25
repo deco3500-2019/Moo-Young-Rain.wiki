@@ -26,11 +26,11 @@
 
 ### [Design Process Overview](https://github.com/deco3500-2019/Moo-Young-Rain/wiki/Design-Process-Overview)
 
-* [Research and data conclusion](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issue-512321933)
+**[1. Research and data conclusion](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issue-512321933)
 <br>Stand up (week 9) - [Interview](https://github.com/deco3500-2019/Moo-Young-Rain/issues/1#issue-504954320) & [Workshop](https://github.com/deco3500-2019/Moo-Young-Rain/issues/2#issue-504962487)
 [Stand up (week 11)](https://github.com/deco3500-2019/Moo-Young-Rain/issues/9#issue-512355326)
-* [Establish Requirements](https://github.com/deco3500-2019/Moo-Young-Rain/issues/3#issue-504967674)
-* [Prototype & Testing](https://github.com/deco3500-2019/Moo-Young-Rain/issues/5#issue-504969621)
-* [Analysis and future plan](https://github.com/deco3500-2019/Moo-Young-Rain/issues/5#issuecomment-546245006)
+**[2.Establish Requirements](https://github.com/deco3500-2019/Moo-Young-Rain/issues/3#issue-504967674)
+**[3.Prototype & Testing](https://github.com/deco3500-2019/Moo-Young-Rain/issues/5#issue-504969621)
+**[4.Analysis and future plan](https://github.com/deco3500-2019/Moo-Young-Rain/issues/5#issuecomment-546245006)
 
-* [Reference](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issuecomment-546215943)
+**[Reference](https://github.com/deco3500-2019/Moo-Young-Rain/issues/6#issuecomment-546215943)
